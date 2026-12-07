@@ -116,4 +116,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/pritamkayet338/leetcode/tree/master/0100-same-tree) |
+## Linked List
+|  |
+| ------- |
+| [0092-reverse-linked-list-ii](https://github.com/pritamkayet338/leetcode/tree/master/0092-reverse-linked-list-ii) |
 <!---LeetCode Topics End-->
